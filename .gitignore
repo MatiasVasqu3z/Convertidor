@@ -3,10 +3,12 @@ __pycache__/
 *.pyo
 *.pyd
 
-venv/
+.venv/
 env/
 
 .DS_store
 Thumbs.db
 
 *.log
+
+.gitignore
